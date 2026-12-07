@@ -4,7 +4,7 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/maximum-product-subarray/
-// Solved on: 2026-12-07T16:45:56.355Z
+// Solved on: 2026-12-07T16:46:05.058Z
 
 class Solution {
 public:
